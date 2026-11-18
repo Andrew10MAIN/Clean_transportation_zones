@@ -26,7 +26,7 @@ Outputs of `did_models.ipynb` go to `03_presentation/01_materials/`:
 * **Unit:** region around a GIOŚ station (Census 2021 250 m grid cells assigned to the nearest station within 7.5 km;
   regions of stations inside a CTZ are clipped to the zone).
 * **Periods:** one month per quarter (March, June, September, December), 2023-03 … 2026-09 (December 2026 not yet available).
-* **Outcomes:** monthly means of 1-hour NO₂, NOx and NO concentrations (GIOŚ); models use ln NOx and ln NO.
+* **Outcomes:** monthly means of 1-hour NO₂, NOx and NO concentrations (GIOŚ); models use ln NO₂, ln NOx and ln NO.
 * **Covariates:** OSM land use (building, road, parking, green, industrial shares; yearly), Meteostat temperature,
   Census 2021 population density.
 * **Treatment:** direct only – region's station lies inside a CTZ (`treated`); `treated_allready` = 1 from the first
