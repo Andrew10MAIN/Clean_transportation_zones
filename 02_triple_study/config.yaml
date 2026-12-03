@@ -1,0 +1,9 @@
+# 06_triple_study – city-level synthetic control: traffic stations, background stations, satellite NO2
+# Treated: Warsaw CTZ (from 2025), Kraków CTZ (from 2026)
+ukraine_project: "C:/Users/andre/Desktop/IDS/23_causal_ml_spillovers/01_empirical_application"   # GEE login helper
+gee_project: "causal-ml-spillovers-empirical"
+months: ["2023-01", "2026-10"]          # monthly series, first and last month
+control_cities: [Białystok, Bydgoszcz, Gdańsk, Gorzów Wielkopolski, Katowice, Kielce, Lublin, Łódź, Olsztyn, Opole,
+                 Poznań, Rzeszów, Szczecin, Toruń, Wrocław, Zielona Góra,                     # voivodeship capitals
+                 Bielsko-Biała, Częstochowa, Jastrzębie-Zdrój, Koszalin, Tarnów, Włocławek]  # smaller cities (traffic donors)
+output_dir: "../03_presentation/03_materials_tripple_study"
